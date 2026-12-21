@@ -1,0 +1,23 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated slide decks, previews & release bundles (never commit outputs into skill repo)
+ppt-output/
+_preview/
+outputs/
+output/
+tmp/
+scratch/
+dist/
+*.local.*
+*.pptx
+*.zip
